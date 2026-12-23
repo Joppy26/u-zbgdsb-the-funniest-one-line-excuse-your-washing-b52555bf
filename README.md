@@ -6,9 +6,9 @@
 
 Bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf
 
-A deterministic entry for the MakeFun one-line washing machine excuse competition. The machine confesses in first person, names the exact sock it kept, blames the Sunday overload past the Max line and its ignored thumping drum, and lands the grudge as overtime paid in cotton.
+A deterministic entry for the MakeFun one-line washing machine excuse competition. The machine confesses in first person, names the exact sock it kept, lists years of overload past the Max line, cold cycles and a screaming drum, and lands the grudge as severance for a filter nobody cleaned.
 
-> I did eat the left Nike sock: cram me past Max every Sunday, ignore my thumping drum, and I start collecting overtime in cotton.
+> Fine, I ate the left Nike sock as severance: stuffed past Max for years, cold cycles, screaming drum, and nobody ever cleaned my filter.
 
 ## Run
 

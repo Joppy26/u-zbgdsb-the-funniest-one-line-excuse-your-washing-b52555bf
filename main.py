@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "I did eat the left Nike sock: cram me past Max every Sunday, "
-    "ignore my thumping drum, and I start collecting overtime in cotton."
+    "Fine, I ate the left Nike sock as severance: stuffed past Max for years, "
+    "cold cycles, screaming drum, and nobody ever cleaned my filter."
 )
 
 
